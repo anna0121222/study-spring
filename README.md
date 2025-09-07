@@ -83,11 +83,11 @@
 	각 코어 및 라이브러리의 버전들도 맞추어야 하지만 Spring Boot를 사용하면 이러한 복잡성을 해결하기에도 좋다.
 
 #### 프로젝트 기본 경로
-    1) src/main/java			          : 서버단 JAVA 파일
-    2) src/test/java			          : 단위 테스트 JAVA 파일
+    1) src/main/java			        : 서버단 JAVA 파일
+    2) src/test/java			        : 단위 테스트 JAVA 파일
     3) src/main/resources		        : 설정 파일 및 뷰단
     4) src/main/resources/static		: css, js, image 등 정적 파일 경로
-    5) src/main/resources/templates	: html 파일 경로
+    5) src/main/resources/templates		: html 파일 경로
     6) build.gradle			            : 라이브러리 관리
     7) application.yml			        : Spring의 모든 설정
 
@@ -96,13 +96,13 @@
 	이때, @Qualifier를 통해 식별자를 설정하면 원하는 객체를 주입받을 수 있다.
 
 #### Spring MVC(Front-Controller Pattern)
-                HandlerMaping
-    REQUEST		   ①	      ②↕	             ③		 ④
-      ]	  ↔	    DispatcherServlet   ↔  HandlerAdapter   ↔  Controller
-    RESPONSE	⑦  ⑥↕	      ⑤↕
-                View	ViewResolver
-                  ↕
-                HTML 및 기타
+                	 HandlerMaping
+    REQUEST		  	   ①	  ②↕	         	③   ④
+      ]	  		↔	 DispatcherServlet   ↔  HandlerAdapter   ↔  Controller
+    RESPONSE	⑦  	   ⑥↕     ⑤↕
+                	 View   ViewResolver
+                  	   ↕
+                     HTML 및 기타
 
 #### MVC 패턴의 특징
 	- HttpServletRequest, HttpServletResponse를 직접 사용한 것을 지양한다.
@@ -157,6 +157,6 @@
 
 #### 3-tier의 구조
 	Presentation ↔ Business ↔ Persistence ↔ DBMS
-	     ↑	           ↑           ↑	      	↑
+	     ↑	          ↑           ↑	      	 ↑
 	Controller     Service    Repository    Mapper
 
